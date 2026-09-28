@@ -22,8 +22,8 @@
     <a href="https://www.researchgate.net/profile/Md-Mahfujul-Karim-Sheikh" target="_blank"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
     <a href="https://scholar.google.com/citations?view_op=search_authors&mauthors=Md+Mahfujul+Karim+Sheikh" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
     <a href="https://www.linkedin.com/in/md-mahfujul-karim-sheikh-12b85b202/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="https://github.com/Mahfujul-01726" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-    <a href="https://mahfujul-01726.github.io/MyPortfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+    <a href="https://github.com/mahfuj735" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    <a href="https://mahfuj735.github.io/MyPortfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
     <a href="mailto:mahfojulemridul@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   </p>
 
@@ -132,7 +132,7 @@
 <table width="100%">
   <tr>
     <td width="100%" style="padding: 15px;">
-      <h3>🏫 <a href="https://github.com/Mahfujul-01726/nubtk_automation">NUBTK Automation System — Complete University ERP Ecosystem</a></h3>
+      <h3>🏫 <a href="https://github.com/mahfuj735/nubtk_automation">NUBTK Automation System — Complete University ERP Ecosystem</a></h3>
       <p>A mission-critical institutional automation ecosystem engineering the entire academic lifecycle for Northern University of Business & Technology Khulna. Consists of integrated cross-platform modules:</p>
       <ul>
         <li>🌐 <strong>University Web Portal & Admission Engine:</strong> End-to-end applicant tracking, automated student intake, fee settlement, and online document processing.</li>
@@ -153,7 +153,7 @@
 <table width="100%">
   <tr>
     <td width="50%" style="vertical-align: top; padding: 15px;">
-      <h3>🤖 <a href="https://github.com/Mahfujul-01726/LangChain-Multi-Agent-Research-System">LangChain Multi-Agent Research System</a></h3>
+      <h3>🤖 <a href="https://github.com/mahfuj735/LangChain-Multi-Agent-Research-System">LangChain Multi-Agent Research System</a></h3>
       <p>An autonomous 4-agent intelligent research pipeline featuring specialized search, extraction, synthesis, and critique agents. Deployed with an interactive Streamlit UI using OpenRouter models.</p>
       <p>
         <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain">
@@ -163,7 +163,7 @@
       </p>
     </td>
     <td width="50%" style="vertical-align: top; padding: 15px;">
-      <h3>🧠 <a href="https://github.com/Mahfujul-01726/Agent-AI-with-LangGraph">Agentic AI Workflows with LangGraph & CrewAI</a></h3>
+      <h3>🧠 <a href="https://github.com/mahfuj735/Agent-AI-with-LangGraph">Agentic AI Workflows with LangGraph & CrewAI</a></h3>
       <p>Advanced cyclical graph-based multi-agent coordination systems utilizing LangGraph, AutoGen, and CrewAI for autonomous task execution, code analysis, and blog writing pipelines.</p>
       <p>
         <img src="https://img.shields.io/badge/LangGraph-FF6F00?style=flat-square" alt="LangGraph">
@@ -174,7 +174,7 @@
   </tr>
   <tr>
     <td colspan="2" style="padding: 15px;">
-      <h3>🩺 <a href="https://github.com/Mahfujul-01726/Medical-Chatbot-Application">Medical Healthcare Chatbot & RAG Architecture</a></h3>
+      <h3>🩺 <a href="https://github.com/mahfuj735/Medical-Chatbot-Application">Medical Healthcare Chatbot & RAG Architecture</a></h3>
       <p>Domain-adapted conversational AI assistant built for clinical information retrieval. Features document chunking, semantic vector embeddings, and contextual question-answering for healthcare queries.</p>
       <p>
         <img src="https://img.shields.io/badge/Healthcare_AI-EA4335?style=flat-square" alt="Healthcare">
@@ -189,7 +189,7 @@
 <table width="100%">
   <tr>
     <td width="50%" style="vertical-align: top; padding: 15px;">
-      <h3>🚒 <a href="https://github.com/Mahfujul-01726/Fire-Fighter-Robot-Project-Embeded-System-">Autonomous Firefighter Robot</a></h3>
+      <h3>🚒 <a href="https://github.com/mahfuj735/Fire-Fighter-Robot-Project-Embeded-System-">Autonomous Firefighter Robot</a></h3>
       <p>An autonomous embedded robotics system with integrated Computer Vision and sensor arrays engineered to navigate hazardous zones and extinguish fires with minimal human intervention.</p>
       <p>
         <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++">
@@ -199,7 +199,7 @@
       </p>
     </td>
     <td width="50%" style="vertical-align: top; padding: 15px;">
-      <h3>👁️ <a href="https://github.com/Mahfujul-01726/AutoAttendance">AutoAttendance — Vision Biometric System</a></h3>
+      <h3>👁️ <a href="https://github.com/mahfuj735/AutoAttendance">AutoAttendance — Vision Biometric System</a></h3>
       <p>Automated attendance logging solution leveraging real-time facial feature extraction and computer vision pipelines to eliminate manual attendance tracking in institutional classrooms.</p>
       <p>
         <img src="https://img.shields.io/badge/OpenCV-5C3EEE?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
@@ -210,7 +210,7 @@
   </tr>
   <tr>
     <td width="50%" style="vertical-align: top; padding: 15px;">
-      <h3>🤝 <a href="https://github.com/Mahfujul-01726/Charity-Website">Charity Ecosystem (Mobile + Web + Admin)</a></h3>
+      <h3>🤝 <a href="https://github.com/mahfuj735/Charity-Website">Charity Ecosystem (Mobile + Web + Admin)</a></h3>
       <p>A multi-tier platform for philanthropic operations featuring a Flutter mobile client, a TypeScript admin portal, and a responsive web application.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
@@ -219,7 +219,7 @@
       </p>
     </td>
     <td width="50%" style="vertical-align: top; padding: 15px;">
-      <h3>🎓 <a href="https://github.com/Mahfujul-01726/Generative-AI-Full-Course">Generative AI Master Curriculum</a></h3>
+      <h3>🎓 <a href="https://github.com/mahfuj735/Generative-AI-Full-Course">Generative AI Master Curriculum</a></h3>
       <p>Comprehensive open-access courses covering Transformer architectures, LLM fine-tuning, Agentic frameworks, and practical MLOps pipelines.</p>
       <p>
         <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
@@ -287,16 +287,16 @@
 <table width="100%">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=mahfujul-01726&show_icons=true&locale=en&theme=tokyonight&hide_border=true&line_height=27" alt="GitHub Stats" width="100%" style="border-radius: 10px;" />
+      <img src="https://github-readme-stats.vercel.app/api?username=mahfuj735&show_icons=true&locale=en&theme=tokyonight&hide_border=true&line_height=27" alt="GitHub Stats" width="100%" style="border-radius: 10px;" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahfujul-01726&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="100%" style="border-radius: 10px;" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mahfuj735&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="100%" style="border-radius: 10px;" />
     </td>
   </tr>
 </table>
 
 ### 🔥 Contribution Streak
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mahfujul-01726&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" style="border-radius: 10px; margin-top: 10px;" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mahfuj735&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" style="border-radius: 10px; margin-top: 10px;" />
 
 <br/>
 
@@ -398,8 +398,8 @@
   <a href="https://www.researchgate.net/profile/Md-Mahfujul-Karim-Sheikh"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&mauthors=Md+Mahfujul+Karim+Sheikh"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://www.linkedin.com/in/md-mahfujul-karim-sheikh-12b85b202/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Mahfujul-01726"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://mahfujul-01726.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://github.com/mahfuj735"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://mahfuj735.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://bio.link/mahfuj735"><img src="https://img.shields.io/badge/Bio%20Link-8B5CF6?style=for-the-badge&logo=linktree&logoColor=white" alt="Bio Link"></a>
   <a href="https://www.youtube.com/channel/UCEx44kb6ub6ywhBYEVUWdSA"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="mailto:mahfojulemridul@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -418,7 +418,7 @@
 <h3>✨ <em>"Architecting the Future of Machine Intelligence, Multi-Agent Systems, and Scalable Software."</em> ✨</h3>
 
 <p>
-  <strong>Engineered with ❤️ by <a href="https://github.com/Mahfujul-01726">MD MAHFUJUL KARIM SHEIKH</a></strong>
+  <strong>Engineered with ❤️ by <a href="https://github.com/mahfuj735">MD MAHFUJUL KARIM SHEIKH</a></strong>
 </p>
 
 <p>
@@ -430,7 +430,7 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=mahfujul-01726&color=brightgreen&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=mahfuj735&color=brightgreen&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
