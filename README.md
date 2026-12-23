@@ -337,7 +337,7 @@
 | 🏢 Role / Program | 🏫 Organization & Institution | ⏱️ Duration | 📍 Location |
 |:---|:---|:---|:---|
 | **🛡️ Assistant Senior Officer (Software Quality Assurance)** | **Walton High-Tech Industries PLC** *(Dept. of Research & Innovation)* | Nov 25, 2026 - Present | Walton HQ, Chandra, Gazipur, Dhaka |
-| **💻 Software Engineer** | **AppStick** | June 2, 2024 - Nov 21, 2026 | Khulna, Bangladesh |
+| **💻 Software Engineer** | **AppStick** | June 2, 2026 - Nov 21, 2026 | Khulna, Bangladesh |
 | **🤖 Trainee & Project Lead (AI for Immersive Tech)** | KUET (BDSET Project) | Oct 2024 - Present | Khulna, Bangladesh |
 | **🧠 Trainee (Machine Learning)** | KUET (Edge Project) | Nov 2024 - Present | Khulna, Bangladesh |
 | **📊 Trainee (Data Science)** | Khulna University (Edge Project) | Apr 2024 - Oct 2024 | Khulna, Bangladesh |
