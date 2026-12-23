@@ -7,14 +7,14 @@
   <h1>👨‍💻 MD MAHFUJUL KARIM SHEIKH</h1>
   
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Researcher;Tech+Educator+%26+University+Mentor;Full+Stack+%26+Software+Engineer;LLM+%26+Autonomous+AI+Agent+Specialist" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F5FF&center=true&vCenter=true&width=720&lines=Assistant+Senior+Officer+(R%26I+-+SQA)+%40+Walton;AI+%26+Data+Science+Researcher;Full+Stack+%26+Software+Engineer;LLM+%26+Autonomous+AI+Agent+Specialist;Tech+Educator+%26+University+Mentor" alt="Typing SVG" />
   </a>
   <br/>
 
   <p>
-    <strong>📍 Khulna, Bangladesh</strong> &nbsp;|&nbsp; 
+    <strong>📍 Chandra, Gazipur, Dhaka, Bangladesh</strong> &nbsp;|&nbsp; 
     <strong>🎓 B.Sc. in CSE (NUBTK) &bull; Advanced Diploma (KUET)</strong> &nbsp;|&nbsp; 
-    <strong>💼 Software Engineer at AppStick &bull; AI & Data Science Researcher</strong>
+    <strong>💼 Assistant Senior Officer (R&amp;I – SQA) at Walton High-Tech Industries PLC &bull; AI &amp; Data Science Researcher</strong>
   </p>
 
   <!-- QUICK SOCIAL BADGES -->
@@ -36,7 +36,7 @@
 ## 📌 Executive Profile
 
 <p align="justify">
-  I am an <strong>AI Researcher</strong>, <strong>Software Engineer</strong>, and <strong>Educator</strong> passionate about engineering intelligent systems at the intersection of <strong>Large Language Models (LLMs)</strong>, <strong>Generative AI</strong>, <strong>Computer Vision (CV)</strong>, and <strong>Natural Language Processing (NLP)</strong>. I combine deep scientific inquiry with robust software craftsmanship—building autonomous multi-agent pipelines, edge vision models, and enterprise-grade institutional automation.
+  I am an <strong>Assistant Senior Officer</strong> in the <strong>Department of Research &amp; Innovation (Software Quality Assurance Section)</strong> at <strong>Walton High-Tech Industries PLC</strong>, as well as an <strong>AI Researcher</strong>, <strong>Software Engineer</strong>, and <strong>Educator</strong>. Passionate about engineering reliable and intelligent systems at the intersection of <strong>Software Quality Assurance</strong>, <strong>Large Language Models (LLMs)</strong>, <strong>Generative AI</strong>, <strong>Computer Vision (CV)</strong>, and <strong>Natural Language Processing (NLP)</strong>, I combine deep scientific inquiry with robust software craftsmanship—building autonomous multi-agent pipelines, edge vision models, and enterprise-grade institutional automation.
 </p>
 
 > 🎯 **Core Vision**: *Advancing machine intelligence through foundational research and engineering scalable AI architectures that deliver measurable real-world impact.*
@@ -336,7 +336,8 @@
 
 | 🏢 Role / Program | 🏫 Organization & Institution | ⏱️ Duration | 📍 Location |
 |:---|:---|:---|:---|
-| **💻 Software Engineer** | **AppStick** | June 2, 2024 - Present | Khulna, Bangladesh |
+| **🛡️ Assistant Senior Officer (Software Quality Assurance)** | **Walton High-Tech Industries PLC** *(Dept. of Research & Innovation)* | Nov 25, 2026 - Present | Walton HQ, Chandra, Gazipur, Dhaka |
+| **💻 Software Engineer** | **AppStick** | June 2, 2024 - Nov 21, 2026 | Khulna, Bangladesh |
 | **🤖 Trainee & Project Lead (AI for Immersive Tech)** | KUET (BDSET Project) | Oct 2024 - Present | Khulna, Bangladesh |
 | **🧠 Trainee (Machine Learning)** | KUET (Edge Project) | Nov 2024 - Present | Khulna, Bangladesh |
 | **📊 Trainee (Data Science)** | Khulna University (Edge Project) | Apr 2024 - Oct 2024 | Khulna, Bangladesh |
@@ -426,7 +427,7 @@
 </p>
 
 <p>
-  <em>Last Updated: <strong>September 2026</strong> &nbsp;|&nbsp; Status: <strong>Actively Researching & Engineering</strong> 🚀</em>
+  <em>Last Updated: <strong>December 2026</strong> &nbsp;|&nbsp; Status: <strong>Actively Researching & Engineering</strong> 🚀</em>
 </p>
 
 <p>
